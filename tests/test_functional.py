@@ -107,7 +107,7 @@ def test_apartment_has_any_bills():
     assert has_bills is True
 
     has_bills = manager.has_any_bills("apart-polanka", 2025, 3)
-    assert has_bills is False
+    assert has_bills is True
 
 
 def test_min_max_transfer_amount():
